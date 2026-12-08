@@ -21,18 +21,10 @@ This project implements a wireless 5-axis robotic arm controlled via ESP32 Wi-Fi
 ![Arm Position 3](media/photo3.jpg)
 *Photo 3: Arm at extended position (8s mark)*
 
-> **Note:** Extract snapshots from demo videos using ffmpeg:
-> ```bash
-> ffmpeg -i media/v2.mp4 -ss 00:00:02 -vframes 1 media/photo1.jpg
-> ffmpeg -i media/v2.mp4 -ss 00:00:05 -vframes 1 media/photo2.jpg
-> ffmpeg -i media/v2.mp4 -ss 00:00:08 -vframes 1 media/photo3.jpg
-> ```
-
 ## Video Demonstration
-- **Demo Video 1:** [media/v1.mp4](media/v1.mp4) (8.3MB)
-- **Demo Video 2:** [media/v2.mp4](media/v2.mp4) (14MB)
-
-Both videos are under 50MB and included in the repository.
+> **Note:** Video files are not included in this repository due to size constraints.  
+> Upload demo videos to YouTube/Google Drive and add links here:
+> - [Video Demo Link - Insert YouTube/Drive Link Here]
 
 ## Code Architecture
 
@@ -89,8 +81,6 @@ wireless-5-axis-robotic-arm/
 │   ├── esp32.ino          # ESP32 Wi-Fi controller code
 │   └── arduino.ino        # Arduino motor controller code
 ├── media/
-│   ├── v1.mp4             # Demo video 1
-│   ├── v2.mp4             # Demo video 2
 │   ├── photo1.jpg         # Extracted snapshot (2s)
 │   ├── photo2.jpg         # Extracted snapshot (5s)
 │   └── photo3.jpg         # Extracted snapshot (8s)
