@@ -12,19 +12,23 @@ This project implements a wireless 5-axis robotic arm controlled via ESP32 Wi-Fi
 - **Robot Arm Chassis** - 5-axis mechanical structure
 
 ## Project Gallery
-![Arm Position 1](media/photo1.jpg)
-*Photo 1: Arm at initial position (2s mark)*
+![Gallery 1](media/gallery_1.jpg)
+*Gallery 1: Arm construction view 1*
 
-![Arm Position 2](media/photo2.jpg)
-*Photo 2: Arm at intermediate position (5s mark)*
+![Gallery 2](media/gallery_2.jpg)
+*Gallery 2: Arm construction view 2*
 
-![Arm Position 3](media/photo3.jpg)
-*Photo 3: Arm at extended position (8s mark)*
+![Gallery 3](media/gallery_3.jpg)
+*Gallery 3: Arm construction view 3*
 
-## Video Demonstration
-> **Note:** Video files are not included in this repository due to size constraints.  
-> Upload demo videos to YouTube/Google Drive and add links here:
-> - [Video Demo Link - Insert YouTube/Drive Link Here]
+![Gallery 4](media/gallery_4.jpg)
+*Gallery 4: Arm construction view 4*
+
+![Gallery 5](media/gallery_5.jpg)
+*Gallery 5: Arm assembled view 1*
+
+![Gallery 6](media/gallery_6.jpg)
+*Gallery 6: Arm assembled view 2*
 
 ## Code Architecture
 
@@ -81,10 +85,14 @@ wireless-5-axis-robotic-arm/
 │   ├── esp32.ino          # ESP32 Wi-Fi controller code
 │   └── arduino.ino        # Arduino motor controller code
 ├── media/
-│   ├── photo1.jpg         # Extracted snapshot (2s)
-│   ├── photo2.jpg         # Extracted snapshot (5s)
-│   └── photo3.jpg         # Extracted snapshot (8s)
+│   ├── gallery_1.jpg      # Gallery image 1
+│   ├── gallery_2.jpg      # Gallery image 2
+│   ├── gallery_3.jpg      # Gallery image 3
+│   ├── gallery_4.jpg      # Gallery image 4
+│   ├── gallery_5.jpg      # Gallery image 5
+│   └── gallery_6.jpg      # Gallery image 6
 ├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
