@@ -27,8 +27,6 @@ This project implements a wireless 5-axis robotic arm controlled via ESP32 Wi-Fi
 ![Gallery 5](media/gallery_5.jpg)
 *Gallery 5: Arm assembled view 1*
 
-![Gallery 6](media/gallery_6.jpg)
-*Gallery 6: Arm assembled view 2*
 
 ## Code Architecture
 
